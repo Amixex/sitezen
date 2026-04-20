@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Site</title>
+
+    <style>
+    body {
+        background-color: black;
+        color: white;
+        text-align: center;
+        font-family: Arial;
+    }
+
+    button {
+        background-color: red;
+        color: white;
+        padding: 10px;
+    }
+
+    img {
+        border-radius: 10px;
+        margin: 10px;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    li {
+        margin: 5px;
+    }
+    </style>
+
+</head>
+<body>
+
+<h1>Меня зовут Амир</h1>
+<p id="text">Я учусь программировать</p>
+<input id="nameInput" placeholder="Введи имя">
+<button onclick="sayHello()">Сказать привет</button>
+<p id="result"></p>
+<script>
+function sayHello() {
+    let name = document.getElementById("nameInput").value;
+
+    if (name === "Елизавета Игишева") {
+        document.getElementById("result").innerText =
+        "О, любимая зайка ты моя, умничка моя, я тебя люблю, ты лучшая, я так рад что ты зашла, ты моя любимая девочка, я тебя обожаю, я так счастлив что ты есть в моей жизни, ты моя единственная любовь, я тебя обожаю, ты лучшая на свете, я так счастлив что ты есть в моей жизни❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️";
+    } 
+    else {
+        document.getElementById("result").innerText =
+        "О, это ты " + name;
+    }
+}
+</script>
+<script>
+</script>
+
+<img src="https://via.placeholder.com/150">
+
+<ul>
+    <li>Игры</li>
+    <li>Музыка</li>
+    <li>Программирование</li>
+</ul>
+</body>
+</html>
